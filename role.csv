@@ -1,0 +1,22 @@
+"ROLE_ID","ROLE_NAME","ROLE_DESCRIPTION","ORGANIZATION_ID","ROLE_TYPE","PARENT_ROLE_ID","ADMIN_ROLE_FLAG","SUPER_ADMIN_ROLE_FLAG","SECURITY_PROFILE_TYPE","LANDING_PAGE_ROUTE","ROLE_SECURITY_PROFILE","ORGANIZATION_TYPE_ID","DIGI_CARD_CONFIGURATION_ID","DIGI_CARD_TEMPLATE_ID","FOS_TAGGER"
+1,CS Admin,Admin,1,admin,0,Y,Y,Normal,/home/account-listing,[NULL],1,,,
+2,CEO,Chief Executive Officer,1,Role,15,N,N,Normal,/home/account-listing,[NULL],1,,,
+3,CRO,Chief Risk Officer,1,Role,2,N,N,Normal,/home/account-listing,[NULL],1,,,
+4,HOC,Head of Collections,1,Role,3,N,N,Normal,/home/account-listing,[NULL],1,,,
+5,NCM,National Collection Manager,1,Role,16,N,N,Normal,/home/account-listing,[NULL],1,,,
+6,ZCM,Zonal Collection Manager,1,Role,17,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
+7,RCM,Regional Collection Manager,1,Role,6,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
+8,ACM,Area Collection Manager,1,Role,21,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
+9,CM,Collection Manager,1,Role,8,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,2,1,Y
+10,CO,Collection Officer,1,Role,9,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,Y
+11,Ag Mgr,Collection Agency Manager,1,Role,9,N,N,Organization,/home/account-listing,"{""Data Context"":[""Y""]}",5,,,Y
+12,Agent,Collection Agent,1,Role,11,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",5,2,1,Y
+13,Ag Mgr,Field Agency Manager,1,Role,9,N,N,Organization,/home/account-listing,"{""Data Context"":[""Y""]}",3,,,Y
+14,Agent,Field Agent,1,Role,13,N,N,Allocation,/home/account-listing,"{""Data Context"":[""Y""]}",3,,,Y
+15,MIS and Collection Support,MIS and Collection Support,1,Role,1,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
+16,HOC-Branch,head of collections -branch,1,Role,4,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
+17,CCM,Call Centre Manager,1,Role,5,Y,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
+18,NLCM,National Legal Collection Manager,1,Role,4,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
+19,LM,Legal Manager,1,Role,4,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
+20,Tele Agent,Tele Agent,1,Role,11,N,N,Organization,/home/account-listing,"{""Data Context"":[""Y""]}",5,,,
+21,State Head,State Head,1,Role,7,N,N,Normal,/home/account-listing,"{""Data Context"":[""Y""]}",1,,,
